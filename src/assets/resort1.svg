@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'>
+  <rect width='100%' height='100%' fill='#e6eefc'/> 
+  <g transform='translate(40,40)'>
+    <path d='M0 360 L120 220 L240 360 Z' fill='#cfe4ff' />
+    <path d='M160 360 L300 160 L420 360 Z' fill='#b4d6ff' />
+    <circle cx='640' cy='80' r='40' fill='#ffd86b' />
+  </g>
+</svg>
